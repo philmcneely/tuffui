@@ -46,11 +46,29 @@ import { docs as toolCallGraph } from "@/registry/tool-call-graph/docs";
 import { docs as deployTimeline } from "@/registry/deploy-timeline/docs";
 import { docs as deliveryHeatmap } from "@/registry/delivery-heatmap/docs";
 import { docs as clausePlaybook } from "@/registry/clause-playbook/docs";
+import { docs as tokenFlow } from "@/registry/token-flow/docs";
+import { docs as agentPersona } from "@/registry/agent-persona/docs";
+import { docs as extractionGrid } from "@/registry/extraction-grid/docs";
+import { docs as funnelAnswer } from "@/registry/funnel-answer/docs";
 import { docs as toneRewrite } from "@/registry/tone-rewrite/docs";
 import { docs as inboxCleanup } from "@/registry/inbox-cleanup/docs";
 import { docs as renewalRings } from "@/registry/renewal-rings/docs";
 import { docs as voiceSession } from "@/registry/voice-session/docs";
 import { docs as modelPicker } from "@/registry/model-picker/docs";
+import { docs as subagentSplit } from "@/registry/subagent-split/docs";
+import { docs as planEditor } from "@/registry/plan-editor/docs";
+import { docs as promptTemplate } from "@/registry/prompt-template/docs";
+import { docs as budgetGuard } from "@/registry/budget-guard/docs";
+import { docs as taskBoardAnswer } from "@/registry/task-board-answer/docs";
+import { docs as coEditDoc } from "@/registry/co-edit-doc/docs";
+import { docs as contextPicker } from "@/registry/context-picker/docs";
+import { docs as researchTrail } from "@/registry/research-trail/docs";
+import { docs as guardrailCheck } from "@/registry/guardrail-check/docs";
+import { docs as retrievalInspector } from "@/registry/retrieval-inspector/docs";
+import { docs as paretoFrontier } from "@/registry/pareto-frontier/docs";
+import { docs as bumpRankings } from "@/registry/bump-rankings/docs";
+import { docs as runReceipt } from "@/registry/run-receipt/docs";
+import { docs as apiKeyCard } from "@/registry/api-key-card/docs";
 import { docs as messageLog } from "@/registry/message-log/docs";
 import { docs as divergingBars } from "@/registry/diverging-bars/docs";
 import { docs as blastRadius } from "@/registry/blast-radius/docs";
@@ -85,6 +103,8 @@ import { docs as dataAnswer } from "@/registry/data-answer/docs";
 import { docs as bookingAssistant } from "@/registry/booking-assistant/docs";
 import { docs as agentConsole } from "@/registry/agent-console/docs";
 import { docs as supportWidget } from "@/registry/support-widget/docs";
+import { docs as kilnLanding } from "@/registry/kiln-landing/docs";
+import { docs as hollisLanding } from "@/registry/hollis-landing/docs";
 import { docs as handoffInbox } from "@/registry/handoff-inbox/docs";
 import type { ComponentDocs } from "./types";
 
@@ -137,11 +157,29 @@ export const componentDocs: Record<string, ComponentDocs> = {
   "deploy-timeline": deployTimeline,
   "delivery-heatmap": deliveryHeatmap,
   "clause-playbook": clausePlaybook,
+  "token-flow": tokenFlow,
+  "agent-persona": agentPersona,
+  "extraction-grid": extractionGrid,
+  "funnel-answer": funnelAnswer,
   "tone-rewrite": toneRewrite,
   "inbox-cleanup": inboxCleanup,
   "renewal-rings": renewalRings,
   "voice-session": voiceSession,
   "model-picker": modelPicker,
+  "subagent-split": subagentSplit,
+  "plan-editor": planEditor,
+  "prompt-template": promptTemplate,
+  "budget-guard": budgetGuard,
+  "task-board-answer": taskBoardAnswer,
+  "co-edit-doc": coEditDoc,
+  "context-picker": contextPicker,
+  "research-trail": researchTrail,
+  "guardrail-check": guardrailCheck,
+  "retrieval-inspector": retrievalInspector,
+  "pareto-frontier": paretoFrontier,
+  "bump-rankings": bumpRankings,
+  "run-receipt": runReceipt,
+  "api-key-card": apiKeyCard,
   "message-log": messageLog,
   "diverging-bars": divergingBars,
   "blast-radius": blastRadius,
@@ -176,5 +214,7 @@ export const componentDocs: Record<string, ComponentDocs> = {
   "booking-assistant": bookingAssistant,
   "agent-console": agentConsole,
   "support-widget": supportWidget,
+  "kiln-landing": kilnLanding,
+  "hollis-landing": hollisLanding,
   "handoff-inbox": handoffInbox,
 };

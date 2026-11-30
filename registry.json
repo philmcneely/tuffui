@@ -882,6 +882,63 @@
       ]
     },
     {
+      "name": "kiln-landing",
+      "type": "registry:ui",
+      "title": "Coding Agent Landing",
+      "description": "A full landing page for a coding agent — live session in the hero, a bento of working components, three-step flow, rolling stats, pricing with a monthly/yearly toggle, FAQ and footer.",
+      "categories": [
+        "landings"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/action-button.json",
+        "https://tuffui.com/r/status-pill.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/kiln-landing/kiln-landing.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "hollis-landing",
+      "type": "registry:ui",
+      "title": "Support Agent Landing",
+      "description": "A full landing page for an AI support agent — a live chat that issues a refund in the hero, rolling outcome stats, feature rows with a voice call, an approval queue and a warm handoff, usage pricing with a slider, FAQ and footer.",
+      "categories": [
+        "landings"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/action-button.json",
+        "https://tuffui.com/r/agent-avatar.json",
+        "https://tuffui.com/r/disclosure.json",
+        "https://tuffui.com/r/range-slider.json",
+        "https://tuffui.com/r/rolling-number.json",
+        "https://tuffui.com/r/segmented-control.json",
+        "https://tuffui.com/r/status-pill.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/hollis-landing/hollis-landing.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "model-picker",
       "type": "registry:ui",
       "title": "Model Picker",
@@ -932,6 +989,35 @@
       "files": [
         {
           "path": "registry/voice-session/voice-session.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "prompt-template",
+      "type": "registry:ui",
+      "title": "Prompt Template",
+      "description": "A saved prompt read as text, with each variable an inline pill — type, pick, step or attach, Tab to the next empty one.",
+      "categories": [
+        "conversation"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/action-button.json",
+        "https://tuffui.com/r/key-hint.json",
+        "https://tuffui.com/r/rolling-number.json",
+        "https://tuffui.com/r/status-pill.json",
+        "https://tuffui.com/r/surface.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/prompt-template/prompt-template.tsx",
           "type": "registry:ui"
         }
       ]
@@ -1100,6 +1186,96 @@
       ]
     },
     {
+      "name": "guardrail-check",
+      "type": "registry:ui",
+      "title": "Guardrail Check",
+      "description": "Live safety and policy gate for an agent payload — streams policy checks, highlights flagged spans inline, toggles Redacted vs Original, and lets you allow or block with undo.",
+      "categories": [
+        "tools"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/action-button.json",
+        "https://tuffui.com/r/rolling-number.json",
+        "https://tuffui.com/r/segmented-control.json",
+        "https://tuffui.com/r/status-pill.json",
+        "https://tuffui.com/r/surface.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/guardrail-check/guardrail-check.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "agent-persona",
+      "type": "registry:ui",
+      "title": "Agent Persona",
+      "description": "Set up an agent in one card — name, a cycling avatar, formal–casual and brief–detailed sliders, a voice and capped tool chips, with a live greeting that rewrites as you go.",
+      "categories": [
+        "tools"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/action-button.json",
+        "https://tuffui.com/r/agent-avatar.json",
+        "https://tuffui.com/r/range-slider.json",
+        "https://tuffui.com/r/rolling-number.json",
+        "https://tuffui.com/r/segmented-control.json",
+        "https://tuffui.com/r/surface.json",
+        "https://tuffui.com/r/text-field.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/agent-persona/agent-persona.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "api-key-card",
+      "type": "registry:ui",
+      "title": "API Key Card",
+      "description": "Issue a key to an agent from chat — name, scope chips and a lifetime, the key revealed once with a scramble, then masked with usage, Rotate and a hold-to-revoke.",
+      "categories": [
+        "tools"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/action-button.json",
+        "https://tuffui.com/r/rolling-number.json",
+        "https://tuffui.com/r/segmented-control.json",
+        "https://tuffui.com/r/status-pill.json",
+        "https://tuffui.com/r/surface.json",
+        "https://tuffui.com/r/text-field.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/api-key-card/api-key-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "tool-approval-queue",
       "type": "registry:ui",
       "title": "Tool Approval Queue",
@@ -1243,6 +1419,95 @@
       ]
     },
     {
+      "name": "plan-editor",
+      "type": "registry:ui",
+      "title": "Plan Editor",
+      "description": "The agent's plan before it runs — drag steps into order, switch them off, edit them, set Ask first, and watch totals update. Run plan turns the same rows into live progress.",
+      "categories": [
+        "planning"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/action-button.json",
+        "https://tuffui.com/r/choice-controls.json",
+        "https://tuffui.com/r/rolling-number.json",
+        "https://tuffui.com/r/status-pill.json",
+        "https://tuffui.com/r/surface.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/plan-editor/plan-editor.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "subagent-split",
+      "type": "registry:ui",
+      "title": "Subagent Split",
+      "description": "A lead agent forks a goal into subagent lanes with live steps, tokens and questions, then merges their reports — every point marked with the lane it came from.",
+      "categories": [
+        "planning"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/action-button.json",
+        "https://tuffui.com/r/progress-bar.json",
+        "https://tuffui.com/r/rolling-number.json",
+        "https://tuffui.com/r/status-pill.json",
+        "https://tuffui.com/r/surface.json",
+        "https://tuffui.com/r/tooltip-hint.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/subagent-split/subagent-split.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "task-board-answer",
+      "type": "registry:ui",
+      "title": "Task Board Answer",
+      "description": "An agent's breakdown of a project as a mini board — cards stream into Todo, Doing and Done, drag between columns, rename in place, then create them all.",
+      "categories": [
+        "planning"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/action-button.json",
+        "https://tuffui.com/r/agent-avatar.json",
+        "https://tuffui.com/r/loader.json",
+        "https://tuffui.com/r/rolling-number.json",
+        "https://tuffui.com/r/status-pill.json",
+        "https://tuffui.com/r/surface.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/task-board-answer/task-board-answer.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "background-agents",
       "type": "registry:ui",
       "title": "Background Agents Panel",
@@ -1294,6 +1559,64 @@
       "files": [
         {
           "path": "registry/checkpoint-timeline/checkpoint-timeline.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "retrieval-inspector",
+      "type": "registry:ui",
+      "title": "Retrieval Inspector",
+      "description": "RAG chunk inspector with a draggable similarity cutoff strip — switch Hybrid, Vector or Keyword scoring, expand matched passages, and pin or exclude chunks against a token budget.",
+      "categories": [
+        "observability"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/action-button.json",
+        "https://tuffui.com/r/rolling-number.json",
+        "https://tuffui.com/r/segmented-control.json",
+        "https://tuffui.com/r/status-pill.json",
+        "https://tuffui.com/r/surface.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/retrieval-inspector/retrieval-inspector.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "research-trail",
+      "type": "registry:ui",
+      "title": "Research Trail",
+      "description": "Live trail of a deep-research run: each search query with the pages it opened as they're read, used or skipped, folding into one chip when done.",
+      "categories": [
+        "observability"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/action-button.json",
+        "https://tuffui.com/r/rolling-number.json",
+        "https://tuffui.com/r/status-pill.json",
+        "https://tuffui.com/r/surface.json",
+        "https://tuffui.com/r/tooltip-hint.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/research-trail/research-trail.tsx",
           "type": "registry:ui"
         }
       ]
@@ -1456,6 +1779,175 @@
       "files": [
         {
           "path": "registry/deploy-timeline/deploy-timeline.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "pareto-frontier",
+      "type": "registry:ui",
+      "title": "Pareto Frontier",
+      "description": "Cost vs. quality scatter with the Pareto-optimal envelope drawn in — drag the ceiling line to filter options and pick the best model under budget.",
+      "categories": [
+        "generative"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/rolling-number.json",
+        "https://tuffui.com/r/status-pill.json",
+        "https://tuffui.com/r/surface.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/pareto-frontier/pareto-frontier.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "bump-rankings",
+      "type": "registry:ui",
+      "title": "Bump Rankings",
+      "description": "Smooth Bezier rank ribbons across benchmarks or weeks — morph between Rank lanes and Score positions, hover or pin any model to inspect node scores and rank movement.",
+      "categories": [
+        "generative"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/segmented-control.json",
+        "https://tuffui.com/r/surface.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/bump-rankings/bump-rankings.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "extraction-grid",
+      "type": "registry:ui",
+      "title": "Extraction Grid",
+      "description": "An agent reading a stack of invoices into a sheet — values stream in with confidence bars, weak ones flagged for review, each cell opening its source passage, editable like a spreadsheet.",
+      "categories": [
+        "generative"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/action-button.json",
+        "https://tuffui.com/r/key-hint.json",
+        "https://tuffui.com/r/loading-skeleton.json",
+        "https://tuffui.com/r/rolling-number.json",
+        "https://tuffui.com/r/status-pill.json",
+        "https://tuffui.com/r/surface.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/extraction-grid/extraction-grid.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "funnel-answer",
+      "type": "registry:ui",
+      "title": "Funnel Answer",
+      "description": "An agent's answer to where users drop off — a stepped funnel against last period, the costliest drop marked and each step opening into its top reasons.",
+      "categories": [
+        "generative"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/prompt-suggestions.json",
+        "https://tuffui.com/r/rolling-number.json",
+        "https://tuffui.com/r/segmented-control.json",
+        "https://tuffui.com/r/status-pill.json",
+        "https://tuffui.com/r/surface.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/funnel-answer/funnel-answer.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "token-flow",
+      "type": "registry:ui",
+      "title": "Token Flow",
+      "description": "Why a run cost what it did — a sankey from inputs through stages to outcomes in tokens or dollars, with the costliest input flagged and a fix to apply.",
+      "categories": [
+        "generative"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/action-button.json",
+        "https://tuffui.com/r/rolling-number.json",
+        "https://tuffui.com/r/segmented-control.json",
+        "https://tuffui.com/r/surface.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/token-flow/token-flow.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "co-edit-doc",
+      "type": "registry:ui",
+      "title": "Co-edit Doc",
+      "description": "A document the agent edits next to you — its own labelled caret, insertions and strike-throughs as suggestions, and margin notes on why, each to accept or reject.",
+      "categories": [
+        "generative"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/action-button.json",
+        "https://tuffui.com/r/agent-avatar.json",
+        "https://tuffui.com/r/rolling-number.json",
+        "https://tuffui.com/r/status-pill.json",
+        "https://tuffui.com/r/surface.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/co-edit-doc/co-edit-doc.tsx",
           "type": "registry:ui"
         }
       ]
@@ -1629,6 +2121,90 @@
       "files": [
         {
           "path": "registry/message-log/message-log.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "run-receipt",
+      "type": "registry:ui",
+      "title": "Run Receipt",
+      "description": "What you bought with an agent run, printed as a receipt — steps and tools with cost, tokens, the cache discount, a rolling total, a PASSED stamp and a barcode of the run id.",
+      "categories": [
+        "usage"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/action-button.json",
+        "https://tuffui.com/r/rolling-number.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/run-receipt/run-receipt.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "context-picker",
+      "type": "registry:ui",
+      "title": "Context Picker",
+      "description": "Pick the files, docs and past chats that go into context, each a coloured stretch of the window bar, with suggested excerpts and an overflow warning.",
+      "categories": [
+        "usage"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/action-button.json",
+        "https://tuffui.com/r/rolling-number.json",
+        "https://tuffui.com/r/segmented-control.json",
+        "https://tuffui.com/r/status-pill.json",
+        "https://tuffui.com/r/surface.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/context-picker/context-picker.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "budget-guard",
+      "type": "registry:ui",
+      "title": "Budget Guard",
+      "description": "A monthly spend cap you drag on the chart — forecast at the current pace, the day it's hit, and what happens then.",
+      "categories": [
+        "usage"
+      ],
+      "dependencies": [
+        "@phosphor-icons/react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://tuffui.com/r/theme.json",
+        "https://tuffui.com/r/action-button.json",
+        "https://tuffui.com/r/rolling-number.json",
+        "https://tuffui.com/r/segmented-control.json",
+        "https://tuffui.com/r/status-pill.json",
+        "https://tuffui.com/r/surface.json",
+        "https://tuffui.com/r/motion-tokens.json",
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/budget-guard/budget-guard.tsx",
           "type": "registry:ui"
         }
       ]

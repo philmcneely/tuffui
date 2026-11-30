@@ -1,6 +1,7 @@
 export const categories = [
   { id: "foundations", name: "Foundations" },
   { id: "screens", name: "Screens" },
+  { id: "landings", name: "Landing Pages" },
   { id: "conversation", name: "Conversation" },
   { id: "tools", name: "Tools & Approvals" },
   { id: "generative", name: "Interactive Answers" },
@@ -335,6 +336,28 @@ export const catalog: CatalogEntry[] = [
     rtl: true,
   },
   {
+    slug: "kiln-landing",
+    name: "Coding Agent Landing",
+    description:
+      "A full landing page for a coding agent — live session in the hero, a bento of working components, three-step flow, rolling stats, pricing with a monthly/yearly toggle, FAQ and footer.",
+    category: "landings",
+    variants: ["Default"],
+    status: "ready",
+    added: "2026-11-14",
+    rtl: true,
+  },
+  {
+    slug: "hollis-landing",
+    name: "Support Agent Landing",
+    description:
+      "A full landing page for an AI support agent — a live chat that issues a refund in the hero, rolling outcome stats, feature rows with a voice call, an approval queue and a warm handoff, usage pricing with a slider, FAQ and footer.",
+    category: "landings",
+    variants: ["Default"],
+    status: "ready",
+    added: "2026-11-14",
+    rtl: true,
+  },
+  {
     slug: "model-picker",
     name: "Model Picker",
     description:
@@ -354,6 +377,17 @@ export const catalog: CatalogEntry[] = [
     variants: ["Default"],
     status: "ready",
     added: "2026-11-16",
+    rtl: true,
+  },
+  {
+    slug: "prompt-template",
+    name: "Prompt Template",
+    description:
+      "A saved prompt read as text, with each variable an inline pill — type, pick, step or attach, Tab to the next empty one.",
+    category: "conversation",
+    variants: ["Default"],
+    status: "ready",
+    added: "2026-11-13",
     rtl: true,
   },
   {
@@ -417,6 +451,39 @@ export const catalog: CatalogEntry[] = [
     rtl: true,
   },
   {
+    slug: "guardrail-check",
+    name: "Guardrail Check",
+    description:
+      "Live safety and policy gate for an agent payload — streams policy checks, highlights flagged spans inline, toggles Redacted vs Original, and lets you allow or block with undo.",
+    category: "tools",
+    variants: ["Flagged", "Clean"],
+    status: "ready",
+    added: "2026-11-30",
+    rtl: true,
+  },
+  {
+    slug: "agent-persona",
+    name: "Agent Persona",
+    description:
+      "Set up an agent in one card — name, a cycling avatar, formal–casual and brief–detailed sliders, a voice and capped tool chips, with a live greeting that rewrites as you go.",
+    category: "tools",
+    variants: ["Default"],
+    status: "ready",
+    added: "2026-11-13",
+    rtl: true,
+  },
+  {
+    slug: "api-key-card",
+    name: "API Key Card",
+    description:
+      "Issue a key to an agent from chat — name, scope chips and a lifetime, the key revealed once with a scramble, then masked with usage, Rotate and a hold-to-revoke.",
+    category: "tools",
+    variants: ["Default"],
+    status: "ready",
+    added: "2026-11-13",
+    rtl: true,
+  },
+  {
     slug: "tool-approval-queue",
     name: "Tool Approval Queue",
     description:
@@ -467,6 +534,39 @@ export const catalog: CatalogEntry[] = [
     rtl: true,
   },
   {
+    slug: "plan-editor",
+    name: "Plan Editor",
+    description:
+      "The agent's plan before it runs — drag steps into order, switch them off, edit them, set Ask first, and watch totals update. Run plan turns the same rows into live progress.",
+    category: "planning",
+    variants: ["Default"],
+    status: "ready",
+    added: "2026-11-13",
+    rtl: true,
+  },
+  {
+    slug: "subagent-split",
+    name: "Subagent Split",
+    description:
+      "A lead agent forks a goal into subagent lanes with live steps, tokens and questions, then merges their reports — every point marked with the lane it came from.",
+    category: "planning",
+    variants: ["Default"],
+    status: "ready",
+    added: "2026-11-13",
+    rtl: true,
+  },
+  {
+    slug: "task-board-answer",
+    name: "Task Board Answer",
+    description:
+      "An agent's breakdown of a project as a mini board — cards stream into Todo, Doing and Done, drag between columns, rename in place, then create them all.",
+    category: "planning",
+    variants: ["Default"],
+    status: "ready",
+    added: "2026-11-13",
+    rtl: true,
+  },
+  {
     slug: "background-agents",
     name: "Background Agents Panel",
     description:
@@ -484,6 +584,28 @@ export const catalog: CatalogEntry[] = [
     category: "planning",
     variants: ["Timeline", "Compact"],
     status: "ready",
+    rtl: true,
+  },
+  {
+    slug: "retrieval-inspector",
+    name: "Retrieval Inspector",
+    description:
+      "RAG chunk inspector with a draggable similarity cutoff strip — switch Hybrid, Vector or Keyword scoring, expand matched passages, and pin or exclude chunks against a token budget.",
+    category: "observability",
+    variants: ["Hybrid", "Vector"],
+    status: "ready",
+    added: "2026-11-30",
+    rtl: true,
+  },
+  {
+    slug: "research-trail",
+    name: "Research Trail",
+    description:
+      "Live trail of a deep-research run: each search query with the pages it opened as they're read, used or skipped, folding into one chip when done.",
+    category: "observability",
+    variants: ["Default"],
+    status: "ready",
+    added: "2026-11-16",
     rtl: true,
   },
   {
@@ -551,6 +673,72 @@ export const catalog: CatalogEntry[] = [
     rtl: true,
   },
   {
+    slug: "pareto-frontier",
+    name: "Pareto Frontier",
+    description:
+      "Cost vs. quality scatter with the Pareto-optimal envelope drawn in — drag the ceiling line to filter options and pick the best model under budget.",
+    category: "generative",
+    variants: ["Models", "Prompts"],
+    status: "ready",
+    added: "2026-11-30",
+    rtl: true,
+  },
+  {
+    slug: "bump-rankings",
+    name: "Bump Rankings",
+    description:
+      "Smooth Bezier rank ribbons across benchmarks or weeks — morph between Rank lanes and Score positions, hover or pin any model to inspect node scores and rank movement.",
+    category: "generative",
+    variants: ["Benchmarks", "Weekly"],
+    status: "ready",
+    added: "2026-11-30",
+    rtl: true,
+  },
+  {
+    slug: "extraction-grid",
+    name: "Extraction Grid",
+    description:
+      "An agent reading a stack of invoices into a sheet — values stream in with confidence bars, weak ones flagged for review, each cell opening its source passage, editable like a spreadsheet.",
+    category: "generative",
+    variants: ["Default"],
+    status: "ready",
+    added: "2026-11-16",
+    rtl: true,
+  },
+  {
+    slug: "funnel-answer",
+    name: "Funnel Answer",
+    description:
+      "An agent's answer to where users drop off — a stepped funnel against last period, the costliest drop marked and each step opening into its top reasons.",
+    category: "generative",
+    variants: ["Default"],
+    status: "ready",
+    added: "2026-11-13",
+    rtl: true,
+  },
+  {
+    slug: "token-flow",
+    name: "Token Flow",
+    description:
+      "Why a run cost what it did — a sankey from inputs through stages to outcomes in tokens or dollars, with the costliest input flagged and a fix to apply.",
+    category: "generative",
+    variants: ["Default"],
+    status: "ready",
+    added: "2026-11-13",
+    rtl: true,
+  },
+  {
+    slug: "co-edit-doc",
+    name: "Co-edit Doc",
+    description:
+      "A document the agent edits next to you — its own labelled caret, insertions and strike-throughs as suggestions, and margin notes on why, each to accept or reject.",
+    category: "generative",
+    variants: ["Default"],
+    status: "ready",
+    added: "2026-11-13",
+    rtl: true,
+  },
+  {
     slug: "tone-rewrite",
     name: "Tone Rewrite",
     description:
@@ -614,6 +802,39 @@ export const catalog: CatalogEntry[] = [
     variants: ["Default"],
     status: "ready",
     added: "2026-11-11",
+    rtl: true,
+  },
+  {
+    slug: "run-receipt",
+    name: "Run Receipt",
+    description:
+      "What you bought with an agent run, printed as a receipt — steps and tools with cost, tokens, the cache discount, a rolling total, a PASSED stamp and a barcode of the run id.",
+    category: "usage",
+    variants: ["Default"],
+    status: "ready",
+    added: "2026-11-13",
+    rtl: true,
+  },
+  {
+    slug: "context-picker",
+    name: "Context Picker",
+    description:
+      "Pick the files, docs and past chats that go into context, each a coloured stretch of the window bar, with suggested excerpts and an overflow warning.",
+    category: "usage",
+    variants: ["Default"],
+    status: "ready",
+    added: "2026-11-13",
+    rtl: true,
+  },
+  {
+    slug: "budget-guard",
+    name: "Budget Guard",
+    description:
+      "A monthly spend cap you drag on the chart — forecast at the current pace, the day it's hit, and what happens then.",
+    category: "usage",
+    variants: ["Default"],
+    status: "ready",
+    added: "2026-11-13",
     rtl: true,
   },
   {
@@ -931,7 +1152,8 @@ export function getEntry(slug: string) {
 }
 
 /** Screens are whole app screens made of components; they preview in a device frame. */
-export const isScreen = (entry: CatalogEntry) => entry.category === "screens";
+export const isScreen = (entry: CatalogEntry) =>
+  entry.category === "screens" || entry.category === "landings";
 
 export function getCategory(id: CategoryId) {
   return categories.find((category) => category.id === id)!;
