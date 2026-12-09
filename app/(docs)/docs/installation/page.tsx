@@ -43,6 +43,7 @@ export default async function InstallationPage() {
       description="Components are copied into your project with the shadcn CLI, so you own every line. Set up the shared pieces once, then add what you need."
       toc={toc}
       prev={{ href: "/components", name: "Introduction" }}
+      next={{ href: "/docs/mcp", name: "MCP" }}
     >
       <DocsSection id="requirements" title="Requirements">
         <p className="text-sm leading-6 text-muted-foreground">

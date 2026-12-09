@@ -1180,4 +1180,5 @@ export function getNeighbors(slug: string) {
 export const docsPages = [
   { href: "/components", name: "Introduction" },
   { href: "/docs/installation", name: "Installation" },
+  { href: "/docs/mcp", name: "MCP" },
 ] as const;

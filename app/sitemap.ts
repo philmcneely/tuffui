@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absoluteUrl("/"), changeFrequency: "weekly", priority: 1 },
     { url: absoluteUrl("/components"), changeFrequency: "weekly", priority: 0.9 },
     { url: absoluteUrl("/docs/installation"), changeFrequency: "monthly", priority: 0.8 },
+    { url: absoluteUrl("/docs/mcp"), changeFrequency: "monthly", priority: 0.8 },
     ...catalog.map((entry) => ({
       url: absoluteUrl(`/components/${entry.slug}`),
       changeFrequency: "monthly" as const,

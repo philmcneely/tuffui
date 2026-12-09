@@ -11,6 +11,7 @@ export function GET() {
     "## Docs",
     "",
     `- [Installation](${siteConfig.url}/docs/installation): shadcn init, theme tokens, the cn helper and motion.`,
+    `- [MCP](${siteConfig.url}/docs/mcp): add the @tuffui registry to components.json and use the shadcn MCP server from Claude Code, Cursor, VS Code or Codex.`,
     `- [Full reference](${siteConfig.url}/llms-full.txt): every component with props, usage and types.`,
     "",
     "## Components",
